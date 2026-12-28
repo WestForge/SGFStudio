@@ -8,6 +8,8 @@ SGFStudio helps you take a game idea to something you can play, using Unreal Eng
 
 It's a set of plain Markdown guides that you and your assistant both follow. You decide what the game is and whether it's fun. Your assistant helps you plan, build and check it, one playable step at a time.
 
+**[Get SGF on Fab](https://www.fab.com/listings/b3a08918-3fa1-45ae-99ed-652c9e1759ea)** · [Documentation](https://www.westforge.net/sgf/docs/) · [Discord](https://discord.gg/ZnEvmR6puV) · [YouTube](https://www.youtube.com/@WestForgeStudio)
+
 ## Try it in five minutes
 
 You don't need Unreal or SGF for this part.
@@ -35,7 +37,7 @@ Use one copy of this folder for each game. The [user guide](Docs/UserGuide.md) w
 ## What you need to build
 
 - Unreal Engine 5.9 on Windows
-- SGF 2.2, available separately. [Installation guide](https://www.westforge.net/sgf/docs/start-here/install/)
+- SGF 2.2, sold separately. [Get SGF on Fab](https://www.fab.com/listings/b3a08918-3fa1-45ae-99ed-652c9e1759ea), then follow the [installation guide](https://www.westforge.net/sgf/docs/start-here/install/). Before you buy, check that the listing includes Unreal Engine 5.9
 - The C++ tools for Unreal Engine 5.9, if you install SGF from source, even for a Blueprint project
 
 You don't need finished art to start. Simple shapes and Unreal's own template mannequin are enough to test an idea. Your game will need its own characters, animations and worlds later, because SGF doesn't include them.

@@ -46,7 +46,7 @@ The plan should also say what might not work. Here that was the creature's learn
 
 > Set up my Unreal project.
 
-You need Unreal Engine 5.9 on Windows and SGF 2.2. SGF buyers also receive a download link for a Base Project to start from.
+You need Unreal Engine 5.9 on Windows and SGF 2.2. [Get SGF on Fab](https://www.fab.com/listings/b3a08918-3fa1-45ae-99ed-652c9e1759ea), and check that the listing includes Unreal Engine 5.9. SGF buyers also receive a download link for a Base Project to start from.
 
 Some of this happens in the Unreal Editor. Your assistant tells you what to click, or does it itself if it has tools that control Unreal. When something looks wrong, paste the error or describe what you see.
 
@@ -113,5 +113,6 @@ Setup commands that create characters, items and NPCs for you are planned for ve
 - [The full workflow](Workflow.md)
 - [What SGF can do](Architecture/SGF/CapabilityMap.md)
 - [Setup guides](Architecture/SGF/Skills/README.md)
+- [Get SGF on Fab](https://www.fab.com/listings/b3a08918-3fa1-45ae-99ed-652c9e1759ea)
 - [SGF documentation](https://www.westforge.net/sgf/docs/)
 - [SGF Discord](https://discord.gg/ZnEvmR6puV)
