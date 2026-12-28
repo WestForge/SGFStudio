@@ -1,0 +1,19 @@
+# Unreal generated output and IDE state
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+*.sln
+*.slnx
+*.VC.db
+
+# Local tooling and credentials
+.claude/settings.local.json
+CLAUDE.local.md
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
